@@ -10,17 +10,9 @@ Build lean. Run solid.
 
 ## Projects
 
-### [UniPlan](https://github.com/SolidCitadel/UniPlan)
-
-수강신청의 불확실성을 시나리오로 대비하고, 실시간으로 안내받는 서비스.
-
-- 2025-2학기
-- **Tech**: Next.js, Spring Boot, MySQL, Redis, Docker, Pytest
-- **Role**: 단독 풀스택 개발
-
 ### [UniSync](https://github.com/SolidCitadel/UniSync)
 
-Canvas LMS 과제·일정을 개인 캘린더로 자동 통합하여 학업 일정 관리를 단순화하는 서비스.
+Canvas LMS 과제·일정을 개인 캘린더로 자동 통합하여 학업 일정 관리를 단순화하는 서비스
 
 - 2025-2학기
 - **Tech**: Spring Boot, MySQL, Docker, AWS Cognito, SQS, Lambda, LocalStack
@@ -28,7 +20,7 @@ Canvas LMS 과제·일정을 개인 캘린더로 자동 통합하여 학업 일�
 
 ### [DocGraph](https://github.com/KHU-Cloud-2026-H/doc-graph)
 
-Notion 문서를 그래프로 모델링하여 변경 발생 시 연관 문서의 정합성을 검증하는 서비스.
+Notion 문서를 그래프로 모델링하여 변경 발생 시 연관 문서의 정합성을 검증하는 서비스
 
 - 2026-1학기
 - **Tech**: Kotlin Spring Boot, PostgreSQL, Docker, Justfile
